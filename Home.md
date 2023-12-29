@@ -1,3 +1,3 @@
-### ### ![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.appcoda.com%2Fwp-content%2Fuploads%2F2015%2F04%2Freact-native.png&tbnid=pAPgVSgypxrKfM&vet=12ahUKEwjt7r_GvLSDAxUysWMGHS4MBhQQMygBegQIARB1..i&imgrefurl=https%3A%2F%2Fwww.appcoda.com%2Freact-native-introduction%2F&docid=p8Q04lsiEurb7M&w=1024&h=631&q=react%20native&ved=2ahUKEwjt7r_GvLSDAxUysWMGHS4MBhQQMygBegQIARB1)
+![](https://www.appcoda.com/wp-content/uploads/2015/04/react-native.png)
 
 <h1>Welcome to the REACTNATIV wiki!</h1>
